@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Lexicard",
+    "slug": "lexicard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F6F7FB"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F6F7FB"
+      },
+      "package": "com.lexicard.vocab",
+      "permissions": ["READ_EXTERNAL_STORAGE"]
+    },
+    "plugins": [
+      ["expo-sqlite"],
+      ["expo-document-picker", { "iCloudContainerEnvironment": "Production" }]
+    ]
+  }
+}
